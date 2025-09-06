@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f9f9d1;
+    font-family: 'Roboto', sans-serif;
+  }
+  
